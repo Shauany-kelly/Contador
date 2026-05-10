@@ -1,0 +1,45 @@
+
+/* estilizando os botões*/
+button {
+  padding: 10px 20px;
+  font-size: 30px;
+  cursor: pointer;
+  background-color: hotpink;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  
+}
+
+/* colocando uma mudança de cor ao clicar */
+button:active {
+  background-color: pink;
+}
+
+
+/* centralizando tudo */
+body {
+  display: flex;
+  flex-direction: column; 
+  justify-content: center; 
+  align-items: center;     
+  height: 100vh;           
+  margin: 0;               
+}
+
+/* garantindo o alinhamento*/
+.container{
+  text-align: center; 
+  width: 100%;       
+  font-family: sans-serif;
+  font-size: 24px;
+  flex-direction: column;
+  display:flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* aumentando o numero */
+#contador{
+  font-size: 50px;
+}
